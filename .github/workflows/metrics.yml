@@ -16,14 +16,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       
-      - uses: Pranesh-2005/github-readme-stats-fast-action@2644d68957afc6a480911edb2d876f09084c15e8
+      - uses: Pranesh-2005/github-readme-stats-fast-action@573324967bdab760e6566a482baf1c422bd2db17 # v1.4
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&theme=github_dark&hide_border=true&hide_title=true
           path: .cache/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - uses: Pranesh-2005/github-readme-stats-fast-action@2644d68957afc6a480911edb2d876f09084c15e8
+      - uses: Pranesh-2005/github-readme-stats-fast-action@573324967bdab760e6566a482baf1c422bd2db17 # v1.4
         with:
           card: streak
           options: username=${{ github.repository_owner }}&show_icons=true&theme=github_dark&hide_border=true
